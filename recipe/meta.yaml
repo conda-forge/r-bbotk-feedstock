@@ -3,7 +3,7 @@
 
 package:
   name: r-bbotk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 267a98faa89110d923da7d2d5290b27fa8d291740458defb3a89b768beb89c89
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
